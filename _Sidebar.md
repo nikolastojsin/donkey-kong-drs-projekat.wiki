@@ -10,14 +10,9 @@
     </ul>
     Models<br/>
     <ul>
-      Abstract<br/>
-      <ul>
         <a href="#">GameScene</a><br/>
         <a href="#">InfoScene</a><br/>
         <a href="#">PlayableCharacter</a><br/>
-      </ul>
-      Game Objects<br/>
-      <ul>
         <a href="#">FirstPlayer</a><br/>
         <a href="#">SecondPlayer</a><br/>
         <a href="#">Platform</a><br/>
@@ -26,19 +21,10 @@
         <a href="#">HelpSign</a><br/>
         <a href="#">Gorilla</a><br/>
         <a href="#">Barrel</a><br/>
-      </ul>
-      Menu Objects<br/>
-      <ul>
         <a href="#">Button</a><br/>
-      </ul>
-      Scenes<br/>
-      <ul>
         <a href="#">SceneControl</a><br/>
         <a href="#">MainMenu</a><br/>
         <a href="#">FirstLevel</a><br/>
-      </ul>
-      Helpers<br/>
-      <ul>
         <a href="#">GridPainter</a><br/>
         <a href="#">Message</a><br/>
       </ul>
