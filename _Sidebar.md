@@ -1,3 +1,4 @@
+<ul>
 <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki"><b>Home</b></a><br/>
 <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/Technical-Documentation"><b>Technical Documentation</b></a>
 <ul>
@@ -31,4 +32,5 @@
     </ul>
   </ul>
   <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/Networked"><b>Networked version</b></a><br/>
+</ul>
 </ul>
