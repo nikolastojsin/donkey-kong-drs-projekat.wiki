@@ -29,6 +29,6 @@
         <a href="#">Message</a><br/>
       </ul>
     </ul>
-  </ul>
-  <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/Networked"><b>Networked version</b></a><br/>
+    <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/Networked"><b>Networked version</b></a>
+</ul>
 </ul>
