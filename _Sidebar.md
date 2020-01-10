@@ -10,7 +10,7 @@
     </ul>
     Models<br/>
     <ul>
-        <a href="#">GameScene</a><br/>
+        <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/1a.-GameScene">GameScene</a><br/>
         <a href="#">InfoScene</a><br/>
         <a href="#">PlayableCharacter</a><br/>
         <a href="#">FirstPlayer</a><br/>
