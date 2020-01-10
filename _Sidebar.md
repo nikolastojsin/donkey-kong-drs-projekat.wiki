@@ -5,8 +5,8 @@
   <ul>
     Processes<br/>
     <ul>
-      <a href="#">DonkeyKong</a><br/>
-      <a href="#">CollisionControl</a><br/>
+      <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/1a.-DonkeyKong">DonkeyKong</a><br/>
+      <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/1a.-CollisionControl">CollisionControl</a><br/>
     </ul>
     Models<br/>
     <ul>
