@@ -1,7 +1,6 @@
+<ul>
 <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki"><b>Home</b></a><br/>
 <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/Technical-Documentation"><b>Technical Documentation</b></a>
-<ul>
-  <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/Local"><b>Local version</b></a><br/>
   <ul>
     Processes<br/>
     <ul>
@@ -29,6 +28,5 @@
         <a href="#">Message</a><br/>
       </ul>
     </ul>
-    <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/Networked"><b>Networked version</b></a>
 </ul>
 </ul>
