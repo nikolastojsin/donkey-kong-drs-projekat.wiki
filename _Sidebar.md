@@ -6,7 +6,7 @@
     <ul>
         <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/1a.-InfoScene">InfoScene</a><br/>
         <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/1a.-PlayableCharacter">PlayableCharacter</a><br/>
-        <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/1a.-Barrel">Barrel/a><br/>
+        <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/1a.-Barrel">Barrel</a><br/>
         <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/1a-Coin">Coin</a><br/>
         <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/1a.-FirstPlayer">FirstPlayer</a><br/>
         <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/1a.-Gorilla">Gorilla</a><br/>
