@@ -1,3 +1,0 @@
-Local version
-
-Networked version
