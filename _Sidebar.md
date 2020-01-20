@@ -1,6 +1,6 @@
 <ul>
 <a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki"><b>Home</b></a><br/>
-<a href="https://github.com/nikolastojsin/donkey-kong-drs-projekat/wiki/1.-Technical-Documentation"><b>Technical Documentation</b></a>
+<a href="#"><b>Technical Documentation</b></a>
   <ul>
     Client<br/>
     <ul>
